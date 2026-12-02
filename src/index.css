@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --maroon: #550000;
+  --text: #ffffff;
+  --bg: #f8f4ec;
+  --yellow: #ffd700;
+  --dull: #f4f4f4;
+  --btn-click: #d0b104;
+  --about-page-accent: #a06b3f;
+  --primary: #82c14e;
+  --dark-card-bg: rgba(0, 0, 0, 0.641);
+  --surface: #221a16;
+  --surface-2: #2b211c;
+  --collection-text: #f1d5b1;
+  --collection-muted: #caa07a;
+  --collection-accent: #d9a464;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-y: scroll;
+    overflow-x: hidden;
+    font-family: 'Montserrat', sans-serif;
+    color: var(--text);
+    background-color: var(--bg);
+  }
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-slide-up {
+  animation: fadeSlideUp 0.6s ease-out forwards;
+}
